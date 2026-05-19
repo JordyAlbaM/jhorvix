@@ -1,0 +1,12 @@
+{
+    "user_name": "ingeniero",
+    "theme": "light",
+    "colors": {
+        "bg_main": "#F5F5F5",
+        "bg_card": "#FFFFFF",
+        "accent_orange": "#E65100",
+        "text_main": "#333333"
+    },
+    "humor_level": 5,
+    "window_opacity": 0.95
+}
