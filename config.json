@@ -8,5 +8,9 @@
         "text_main": "#333333"
     },
     "humor_level": 5,
-    "window_opacity": 0.95
+    "window_opacity": 0.95,
+    "response_style": "brief",
+    "preferred_music_platform": "spotify",
+    "workspace_path": "C:\\Users\\ACER\\Desktop\\jhorvix",
+    "api_provider": "deepseek"
 }

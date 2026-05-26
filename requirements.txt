@@ -2,3 +2,7 @@ customtkinter
 python-dotenv
 google-generativeai
 requests
+Pillow
+playwright
+pandas
+openpyxl

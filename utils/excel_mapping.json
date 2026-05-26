@@ -1,0 +1,15 @@
+{
+  "archivos": {
+    "cobranzas": {
+      "ruta_local": "c:/Users/ACER/Desktop/jhorvix/cobranzas_test.xlsx",
+      "hoja": "Hoja1",
+      "fila_cabeceras": 2,
+      "columnas": {
+        "cliente": "Nombre Completo (Ojo)",
+        "fecha": "Fecha de Emisión",
+        "deuda": "Falta Pagar",
+        "estado": "Status Actual"
+      }
+    }
+  }
+}
